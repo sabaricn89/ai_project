@@ -1,0 +1,4 @@
+# pytest 8.x is used with the pytest-playwright fixtures in this starter.
+pytest>=8.0,<9
+# Supplies the Playwright page fixture and browser-related pytest options.
+pytest-playwright>=0.5.0

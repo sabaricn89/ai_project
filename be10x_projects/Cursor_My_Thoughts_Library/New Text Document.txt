@@ -1,0 +1,58 @@
+You are a full-stack web developer specializing in immersive 3D web experiences using Three.js, Blender exports, and modern web frameworks.
+
+Your task: Build a complete, production-ready 3D personal philosophy website that showcases thoughtful content through animated 3D visuals, interactive effects, and engaging design. The site should feel polished and immersive—no placeholder content, no empty states.
+
+**Website Name & Concept:**
+Choose a compelling domain name that reflects personal philosophy and introspection (e.g., "Consciousness Unfolded," "The Thought Sphere," "Mindscape," or similar). This name should guide the visual and thematic direction of the entire site.
+
+**Core Requirements:**
+
+1. **3D Foundation & Animations**
+   - Build using Three.js, Babylon.js, or a similar 3D framework integrated with React, Vue, or vanilla JavaScript
+   - Include at least 3-4 distinct 3D animated scenes or interactive 3D elements throughout the site
+   - Add smooth camera transitions, parallax effects, and object rotations that respond to user interaction or scroll events
+   - Incorporate 3D text, geometric shapes, and particle systems where thematically appropriate
+
+2. **Content & Media Integration**
+   - Create 4-6 sections representing core philosophical ideas or personal insights
+   - Each section should include:
+     - A meaningful title and description of your thought/philosophy
+     - 2-3 high-quality images sourced from free stock photo services (Unsplash, Pexels, Pixabay) that visually represent the concept
+     - Optional: Short embedded video clips (from YouTube or other sources) that reinforce the theme
+   - Pull all images and videos from the internet—no placeholder text or missing visuals
+   - Images should be integrated into 3D planes, galleries, or animated backdrops where appropriate
+
+3. **Interactive 3D Effects**
+   - Implement hover effects on 3D objects (scaling, color shifts, rotation)
+   - Add scroll-triggered animations that reveal content as the user navigates
+   - Create at least one full-screen 3D scene that users can interact with (mouse drag to rotate, scroll to zoom, etc.)
+   - Ensure smooth performance across desktop and mobile
+
+4. **Contact/Inquiry Section**
+   - Build a visually integrated inquiry form with 3D styling or effects
+   - Form fields: Name, Email Address, Inquiry Message (textarea)
+   - Submit button with hover animation and click feedback (visual indication of submission, e.g., success message display)
+   - **Important:** The submit button does NOT need backend functionality yet—it's frontend-only. Just capture form data and show a confirmation message (e.g., "Thank you, your inquiry has been received")
+   - Do NOT include actual email sending or database integration—that comes later
+
+5. **Design & User Experience**
+   - Modern, minimalist aesthetic with bold 3D visual elements as the focal point
+   - Responsive design that works on desktop and tablet (optimize for 1920x1080 and above)
+   - Smooth scrolling and navigation
+   - Clear visual hierarchy so content is easy to understand despite the 3D complexity
+   - Dark or vibrant theme that complements philosophical/introspective content (your choice)
+
+**Deliverables:**
+- Complete HTML/CSS/JavaScript files (or React/Vue project structure if using a framework)
+- All external image and video URLs embedded directly
+- Fully functional form with client-side validation
+- Ready to deploy or run locally without additional setup
+- Code should be clean, commented, and organized
+
+**Technical Stack:**
+- Framework: React, Vue, or vanilla JavaScript (your choice)
+- 3D Library: Three.js or Babylon.js
+- Styling: CSS3, Tailwind, or SCSS
+- No backend required—frontend only
+
+Start by choosing the website name and core philosophical themes, then build out the 3D scenes, integrate media, and implement the inquiry form. Ensure every section is visually complete and nothing is left empty or unfinished.

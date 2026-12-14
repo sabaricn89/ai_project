@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"path": "../../Selenium_Masterclass"
+		},
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../Playwright_Python"
+		},
+		{
+			"path": "../../Selenium_Python"
+		}
+	],
+	"settings": {}
+}
