@@ -3,15 +3,15 @@ from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 
-# 1. Launch Chrome
+# WebDriver controls the browser; explicit waits pause until page elements are ready.
 driver = webdriver.Chrome()
 wait = WebDriverWait(driver, 10)
 
 try:
-    # 2. Open website
+    # Navigate to the SauceDemo practice store.
     driver.get("https://www.saucedemo.com/")
 
-    # 3. Enter username
+    # Wait until the username field is visible, then enter the demo account name.
     username = wait.until(
         EC.visibility_of_element_located(
             (By.ID, "user-name")
@@ -19,17 +19,17 @@ try:
     )
     username.send_keys("standard_user")
 
-    # 4. Enter password
+    # Locate the password field by its HTML id and enter the demo password.
     driver.find_element(
         By.ID, "password"
     ).send_keys("secret_sauce")
 
-    # 5. Click login
+    # Submit the login form.
     driver.find_element(
         By.ID, "login-button"
     ).click()
 
-    # 6. Verify successful login
+    # The inventory list appears after a successful login.
     wait.until(
         EC.visibility_of_element_located(
             (By.CLASS_NAME, "inventory_list")
@@ -38,12 +38,12 @@ try:
 
     print("PASS: Login successful")
 
-    # 7. Add product to cart
+    # Add the backpack using its unique button id.
     driver.find_element(
         By.ID, "add-to-cart-sauce-labs-backpack"
     ).click()
 
-    # 8. Verify cart count
+    # Wait for the cart badge and assert it reports exactly one item.
     cart = wait.until(
         EC.visibility_of_element_located(
             (By.CLASS_NAME, "shopping_cart_badge")
@@ -54,10 +54,11 @@ try:
 
     print("PASS: Product added to cart")
 
-    # 9. Take screenshot
+    # Save a screenshot of the current browser window in the working directory.
     driver.save_screenshot("test_result.png")
 
     print("All tests completed successfully!")
 
 finally:
+    # Always close Chrome, including when a wait or assertion fails.
     driver.quit()
