@@ -13,6 +13,10 @@ The suite in `tests/test_saucedemo.py` contains two independent scenarios:
 2. **Locked-out login**: signs in as `locked_out_user` and verifies the error
    message and that the browser remains on the login page.
 
+`tests/linkedin_jobs.py` is a separate demo that searches LinkedIn for
+Data Engineer roles and prints the title, company, and location for up to five
+results. It loads a local Playwright storage-state file.
+
 ## Project files
 
 - `requirements.txt` lists pytest and the pytest integration for Playwright.
@@ -109,6 +113,26 @@ python -m pytest -k checkout -v
 
 The expected result is two passing tests. The tests need network access to
 `https://www.saucedemo.com`.
+
+Run the LinkedIn job-search demo separately:
+
+```powershell
+python -m pytest -s -v tests/linkedin_jobs.py
+```
+
+The demo reads job listings and does not apply for jobs. It uses
+`linkedin-state.json` in the project folder by default. To create or refresh
+this file, run the following command and sign in manually in the browser that
+opens:
+
+```powershell
+python -m playwright codegen --save-storage=linkedin-state.json https://www.linkedin.com/
+```
+
+Set `LINKEDIN_STORAGE_STATE` to use a different local state file. These files
+can contain authentication cookies; keep them private and do not commit them.
+LinkedIn may change its page markup, so selectors may need updating if the site
+changes.
 
 ## Failure diagnostics
 

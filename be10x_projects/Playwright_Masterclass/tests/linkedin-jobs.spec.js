@@ -9,7 +9,7 @@ test('LinkedIn job search demo', async ({ page }) => {
 
   await page.locator('input[aria-label*="Search by title"]').fill('Frontend Engineer');
   await page.keyboard.press('Enter');
-
+// 
   await page.waitForTimeout(5000);
 
   const jobs = page.locator('.job-card-container');
