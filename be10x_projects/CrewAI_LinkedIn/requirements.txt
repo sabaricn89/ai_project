@@ -1,0 +1,11 @@
+# CrewAI core and tools (Python 3.10-3.13 recommended)
+crewai>=0.130.0
+crewai-tools>=0.45.0
+
+# Gemini integration and environment loading
+google-generativeai>=0.8.0
+python-dotenv>=1.0.0
+
+# Supporting HTTP/web parsing dependencies
+requests>=2.32.0
+beautifulsoup4>=4.12.0
